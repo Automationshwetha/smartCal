@@ -1,0 +1,5 @@
+{
+  "name": "Simple Calculator",
+  "description": "A clean and functional calculator app supporting addition, subtraction, multiplication, and division.",
+  "requestFramePermissions": []
+}
